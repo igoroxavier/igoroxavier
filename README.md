@@ -9,7 +9,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3200&pause=1000&color=00E9F7&center=true&multiline=true&width=500&height=80&lines=Computer+Science" alt="Typing SVG" />
   </a>
 </p>
-## Softwares e Linguagens de Programação
 ### Linguagens de programação
 
 <p>
