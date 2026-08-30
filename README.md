@@ -4,7 +4,7 @@
 
 # <p align="center"> Igor Xavier <p/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F700B8&width=435&lines=Igor+Xavier+%7C+Computer+Science)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&center=true&vCenter=true&multiline=true&width=500&lines=Igor+Xavier+;Computer+Science)](https://git.io/typing-svg)
 
 ## Softwares e Linguagens de Programação
 ### Linguagens de programação
