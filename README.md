@@ -14,8 +14,6 @@
 <p>
 <img src=https://img.shields.io/badge/Python-1d4364?logo=python&logoColor=white>
 <img src=https://img.shields.io/badge/C%20-00599c?logo=c&logoColor=white>
-<img src=https://img.shields.io/badge/C%23-68217a?logo=cSharp&logoColor=white>
-<img src=https://img.shields.io/badge/Java-ec2025?logo=java&logoColor=white>
 </p>
 
 ## Idiomas
